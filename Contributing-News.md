@@ -87,6 +87,6 @@ The website maintainer will review your submission and merge it if everything lo
   - Preview your changes (using GitHub’s preview feature) to ensure proper formatting.
   
 - **Getting Help:**
-  - If you run into any issues or have questions, please reach out to the website maintainer or refer to the [Contributing FAQ](Contributing-FAQ).
+  - If you run into any issues or have questions, please reach out to the website maintainer or refer to the [Contributing News FAQ](Contributing-News-FAQ).
 
 Happy contributing!
