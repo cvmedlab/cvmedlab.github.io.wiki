@@ -24,6 +24,7 @@ Welcome to the News Contributions guide! Our lab website’s news section is bui
 - The news items are stored in the dedicated news folder (`news/`).
 - If you're adding a brand new news item, you'll want to add your update in `news/posts/`.  
 - Otherwise, if you’re unsure where to add your update, please check the [Project Structure](#) page or ask the website maintainer.
+- **Before you Start:** Check out other similar news items for examples of how we've done these before. One of these should get you 80% (or more) of the way to a completed set of files for the new news post. 
 
 ### 3. Create a New News Item
 
@@ -31,7 +32,7 @@ Welcome to the News Contributions guide! Our lab website’s news section is bui
   - Create a new Quarto file (with the extension `.qmd`).
   - We recommend naming your file with the date and a short title, for example:
     ```
-    2025-03-25-new-equipment.qmd
+    2025-03-25-new-data.qmd
     ```
 
 - **File Content:**
@@ -46,13 +47,13 @@ Welcome to the News Contributions guide! Our lab website’s news section is bui
     ```
   - Then add your news content below the header. Use Markdown to format text, lists, links, and images. Here’s a simple example:
     ```markdown
-    We are excited to announce the arrival of new imaging equipment in our lab!
+    We are excited to announce the arrival of new data in our lab!
     
     **Highlights:**
-    - Improved resolution
-    - Faster processing times
+    - 4 new years of data
+    - linked death registry
     
-    For more details, check out the [equipment specifications](https://example.com/specs).
+    For more details, check out the [data dictionary](https://example.com/specs).
     ```
 
 ### 4. Commit Your Changes
