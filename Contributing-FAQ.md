@@ -9,7 +9,7 @@
 **A:** Yes. GitHub’s web interface allows you to create, edit, and submit pull requests without using the command line.
 
 ### Q3: Where should I put my news item?
-**A:** News items should be added as a new folder in `[cvmedlab.github.io](https://github.com/cvmedlab/cvmedlab.github.io/tree/main)/[news](https://github.com/cvmedlab/cvmedlab.github.io/tree/main/news)/[posts](https://github.com/cvmedlab/cvmedlab.github.io/tree/main/news/posts)/`, which will contain a single Quarto file `index.qmd` as well as any additional files needed for the post (e.g., pdfs, images, etc..). If you’re uncertain about the location, check the [Project Structure](#) page or contact the website maintainer.
+**A:** News items should be added as a new folder in [cvmedlab.github.io](https://github.com/cvmedlab/cvmedlab.github.io/tree/main) / [news](https://github.com/cvmedlab/cvmedlab.github.io/tree/main/news) / [posts](https://github.com/cvmedlab/cvmedlab.github.io/tree/main/news/posts), which will contain a single Quarto file `index.qmd` as well as any additional files needed for the post (e.g., pdfs, images, etc..). If you’re uncertain about the location, check the [Project Structure](#) page or contact the website maintainer.
 
 ### Q4: How do I preview my news item before submitting a pull request?
 **A:**  
